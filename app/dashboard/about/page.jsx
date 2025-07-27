@@ -75,7 +75,7 @@ export default function AboutPage() {
                 <Github className="w-6 h-6" />
               </a>
               <a
-                href="https://www.linkedin.com/in/priyyannshhu"
+                href="https://www.linkedin.com/in/priyanshu-vishwakarmaa/"
                 target="_blank"
                 className="text-gray-700 hover:text-indigo-700 transition"
               >
